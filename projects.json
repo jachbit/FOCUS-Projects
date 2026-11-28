@@ -1,6 +1,6 @@
 {
   "owner": "jachbit",
-  "updated": "2026-11-20",
+  "updated": "2026-11-28",
   "categories": [
     "Trading Tools",
     "Trading References",
@@ -128,6 +128,13 @@
       "category": "Trading Tools",
       "description": "Results of the timed OSOK straddle on NinjaTrader 8: filter by 8:30 News / 9:30 NY Open / 18:00 Globex, No SL / With SL, paper / live and news release; every trade with its math, with PDF, CSV export and CSV import.",
       "site": "https://jachbit.github.io/FOCUS-OSOK-Statistics/"
+    },
+    {
+      "repo": "FOCUS-APEX-LEGACY-RULES",
+      "title": "Apex Legacy PA Rules",
+      "category": "Trading References",
+      "description": "Apex Legacy Performance Account rules for 25K / 50K / 250K / 300K, checked against Apex's help center: account table with the math, rules tagged Official / Ask support / Safer, a My Account calculator (liquidation level, contract limit, max open loss, 5:1, payout and 30% consistency checks), a tick-button Daily Checklist and a Sources tab, with a printable PDF.",
+      "site": "https://jachbit.github.io/FOCUS-APEX-LEGACY-RULES/"
     }
   ]
 }
