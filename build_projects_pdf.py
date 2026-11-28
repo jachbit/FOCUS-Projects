@@ -331,6 +331,9 @@ def build(latest=False):
 
     doc.build(story, onFirstPage=on_page, onLaterPages=on_page)
     print(f"PDF generated: {out}")
+    if not latest:   # keep only the newest timestamped PDF here; older ones go to "superceded PDF" (standard helper)
+        from pdf_superseded import retire_older
+        retire_older(out)
 
 if __name__ == "__main__":
     import sys
