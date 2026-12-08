@@ -1,6 +1,6 @@
 {
   "owner": "jachbit",
-  "updated": "2026-11-28",
+  "updated": "2026-12-08",
   "categories": [
     "Trading Tools",
     "Trading References",
@@ -22,6 +22,13 @@
       "category": "Trading Tools",
       "description": "Capital doubling and contract scaling plan for futures accounts, with a printable user guide.",
       "site": "https://jachbit.github.io/FFTP/"
+    },
+    {
+      "repo": "FOCUS-RR-PLANNER",
+      "title": "RR Planner",
+      "category": "Trading Tools",
+      "description": "Risk-to-reward trade planner for Apex Legacy PA accounts: risk from the trailing buffer, contracts and stop, scale-out targets, expectancy, path to goal and a GO / CHECK / NO card, with the math shown. PDF plan and 1-page cheat sheet.",
+      "site": "https://jachbit.github.io/FOCUS-RR-PLANNER/"
     },
     {
       "repo": "FMS",
