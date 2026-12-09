@@ -27,7 +27,7 @@
       "repo": "FOCUS-RR-PLANNER",
       "title": "RR Planner",
       "category": "Trading Tools",
-      "description": "Risk-to-reward trade planner for Apex Legacy PA accounts: risk from the trailing buffer, contracts and stop, scale-out targets, expectancy, path to goal and a GO / CHECK / NO card, with the math shown. PDF plan and 1-page cheat sheet.",
+      "description": "Risk-to-reward trade planner for Apex Legacy PA accounts: Safe / Standard / Fast plan presets for 25K, 50K, 250K and 300K picked by Monte Carlo (editable, saved in your browser), odds from your edge, risk from the trailing buffer, contracts and stop, scale-out targets, expectancy, path to goal and a GO / CHECK / NO card, with the math shown. PDF plan and 1-page cheat sheet.",
       "site": "https://jachbit.github.io/FOCUS-RR-PLANNER/"
     },
     {
