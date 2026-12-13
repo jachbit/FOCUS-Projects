@@ -1,6 +1,6 @@
 {
   "owner": "jachbit",
-  "updated": "2026-12-08",
+  "updated": "2026-12-13",
   "categories": [
     "Trading Tools",
     "Trading References",
@@ -29,6 +29,13 @@
       "category": "Trading Tools",
       "description": "Risk-to-reward trade planner for Apex Legacy PA accounts: Safe / Standard / Fast plan presets for 25K, 50K, 250K and 300K picked by Monte Carlo (editable, saved in your browser), odds from your edge, risk from the trailing buffer, contracts and stop, scale-out targets, expectancy, path to goal and a GO / CHECK / NO card, with the math shown. PDF plan and 1-page cheat sheet.",
       "site": "https://jachbit.github.io/FOCUS-RR-PLANNER/"
+    },
+    {
+      "repo": "FOCUS-TOP12",
+      "title": "Top 12",
+      "category": "Trading Tools",
+      "description": "Weekly board of 12 stocks with a trade plan per stock: BUY on a close above resistance, SELL on a close below support, BUY THE DIP 1%+ under support, picked by fixed rules (SMA 20 / 50 / 200, week, last-week, 20-day and 52-week highs and lows) with the math shown. Friday close or Live, chart with the plan lines, earnings date and EPS consensus, Group board shared each week, own list and share link. 2-page cards PDF and CSV. Yahoo / Nasdaq data, no account.",
+      "site": "https://jachbit.github.io/FOCUS-TOP12/"
     },
     {
       "repo": "FMS",
