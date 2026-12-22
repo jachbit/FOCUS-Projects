@@ -1,6 +1,6 @@
 {
   "owner": "jachbit",
-  "updated": "2026-12-13",
+  "updated": "2026-12-22",
   "categories": [
     "Trading Tools",
     "Trading References",
@@ -149,6 +149,13 @@
       "category": "Trading References",
       "description": "Apex Legacy Performance Account rules for 25K / 50K / 250K / 300K, checked against Apex's help center: account table with the math, rules tagged Official / Ask support / Safer, a My Account calculator (liquidation level, contract limit, max open loss, 5:1, payout and 30% consistency checks), a tick-button Daily Checklist and a Sources tab, with a printable PDF.",
       "site": "https://jachbit.github.io/FOCUS-APEX-LEGACY-RULES/"
+    },
+    {
+      "repo": "FOCUS-LAB-STAT-DASHBOARD",
+      "title": "Human Body Lab",
+      "category": "Wellness",
+      "description": "Lab results and vitals rated Normal, Borderline, High Risk or Critical and shown on an interactive body, with effects, what to do and avoid, medicine and check-up alarms, trend charts and a one-page doctor PDF. Data stays in your browser. Educational only, not a diagnosis.",
+      "site": "https://jachbit.github.io/FOCUS-LAB-STAT-DASHBOARD/"
     }
   ]
 }
