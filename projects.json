@@ -154,7 +154,7 @@
       "repo": "FOCUS-LAB-STAT-DASHBOARD",
       "title": "Human Body Lab",
       "category": "Wellness",
-      "description": "Lab results and vitals rated Normal, Borderline, High Risk or Critical and shown on a detailed, animated head-to-toe body, with effects, foods, drinks and exercises checked against your own results, animated body lessons on sugar and 8 nutrients with a quiz, a daily foot check, official health videos and reading, medicine and check-up alarms, dated appointments with reminders, trend charts, a one-page doctor PDF and a step-by-step How to use guide. Data stays in your browser. Educational only, not a diagnosis.",
+      "description": "Lab results and vitals rated Normal, Borderline, High Risk or Critical and shown on a detailed, animated head-to-toe body, with effects, foods, drinks and exercises checked against your own results, animated body lessons on sugar and 8 nutrients with a quiz, a daily foot check, official health videos and reading, spoken result alerts with volume and per-test switches, a talking clock, medicine and check-up alarms, dated appointments with reminders, trend charts, a one-page doctor PDF and a step-by-step How to use guide. Data stays in your browser. Educational only, not a diagnosis.",
       "site": "https://jachbit.github.io/FOCUS-LAB-STAT-DASHBOARD/"
     }
   ]
