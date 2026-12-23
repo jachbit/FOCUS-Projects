@@ -154,7 +154,7 @@
       "repo": "FOCUS-LAB-STAT-DASHBOARD",
       "title": "Human Body Lab",
       "category": "Wellness",
-      "description": "Lab results and vitals rated Normal, Borderline, High Risk or Critical and shown on an interactive body, with effects, what to do and avoid, medicine and check-up alarms, trend charts and a one-page doctor PDF. Data stays in your browser. Educational only, not a diagnosis.",
+      "description": "Lab results and vitals rated Normal, Borderline, High Risk or Critical and shown on an interactive body, with effects, what to do and avoid, medicine and check-up alarms, dated appointments with reminders, trend charts and a one-page doctor PDF. Data stays in your browser. Educational only, not a diagnosis.",
       "site": "https://jachbit.github.io/FOCUS-LAB-STAT-DASHBOARD/"
     }
   ]
