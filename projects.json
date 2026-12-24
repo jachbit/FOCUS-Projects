@@ -34,7 +34,7 @@
       "repo": "FOCUS-KELLY-CRITERION",
       "title": "Kelly Criterion Calculator",
       "category": "Trading Tools",
-      "description": "How much of your risk capital to put on one trade: Full, Half, Quarter and Custom Kelly in dollars and whole contracts from your win chance and entry / target / stop, typed odds or average win / loss, with the math shown. Growth chart, what happens if your win chance is wrong, losing streaks, an option exit plan and a one-page PDF. The Capital Needed tab works backwards: from the option you want to buy to the risk capital it calls for. Numbers stay in your browser.",
+      "description": "How much of your risk capital to put on one trade: Full, Half, Quarter and Custom Kelly in dollars and whole contracts from your win chance and entry / target / stop, typed odds or average win / loss, with the math shown. Growth chart, what happens if your win chance is wrong, losing streaks, an option exit plan and a one-page PDF. The Capital Needed tab works backwards: from the option you want to buy to the risk capital it calls for, or from the capital you have to the most premium to pay and the win chance needed. Numbers stay in your browser.",
       "site": "https://jachbit.github.io/FOCUS-KELLY-CRITERION/"
     },
     {
