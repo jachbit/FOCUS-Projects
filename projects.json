@@ -1,6 +1,6 @@
 {
   "owner": "jachbit",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": [
     "Trading Tools",
     "Trading References",
@@ -29,6 +29,13 @@
       "category": "Trading Tools",
       "description": "Risk-to-reward trade planner for Apex Legacy PA accounts: Safe / Standard / Fast plan presets for 25K, 50K, 250K and 300K picked by Monte Carlo (editable, saved in your browser), odds from your edge, risk from the trailing buffer, contracts and stop, scale-out targets, expectancy, path to goal and a GO / CHECK / NO card, with the math shown. PDF plan and 1-page cheat sheet.",
       "site": "https://jachbit.github.io/FOCUS-RR-PLANNER/"
+    },
+    {
+      "repo": "FOCUS-KELLY-CRITERION",
+      "title": "Kelly Criterion Calculator",
+      "category": "Trading Tools",
+      "description": "How much of your risk capital to put on one trade: Full, Half, Quarter and Custom Kelly in dollars and whole contracts from your win chance and entry / target / stop, typed odds or average win / loss, with the math shown. Growth chart, what happens if your win chance is wrong, losing streaks, an option exit plan and a one-page PDF. Numbers stay in your browser.",
+      "site": "https://jachbit.github.io/FOCUS-KELLY-CRITERION/"
     },
     {
       "repo": "FOCUS-TOP12",
