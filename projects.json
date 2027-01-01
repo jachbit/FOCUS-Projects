@@ -158,6 +158,13 @@
       "site": "https://jachbit.github.io/FOCUS-APEX-LEGACY-RULES/"
     },
     {
+      "repo": "FOCUS-Trading-Library",
+      "title": "Trading Library",
+      "category": "Trading References",
+      "description": "A searchable list of 803 trading and investing book titles for reference, with links to free copies of the books that are in the public domain in the United States.",
+      "site": "https://jachbit.github.io/FOCUS-Trading-Library/"
+    },
+    {
       "repo": "FOCUS-LAB-STAT-DASHBOARD",
       "title": "Human Body Lab",
       "category": "Wellness",
